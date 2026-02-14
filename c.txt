@@ -1,2 +1,2 @@
 Hey there!
-This is "CC" file.
+This is "C" file.
